@@ -1,0 +1,13 @@
+$ python3 orbitcheck.py asset USDC:GAPFZ7AVITBO74EATBUPLT4FCKA2JUY2QOF3FNSC23BW3DIYGIVYQGBP --lang id
+=== USDC issued by GAPFZ7AVITBO74EATBUPLT4FCKA2JUY2QOF3FNSC23BW3DIYGIVYQGBP (mainnet) ===
+Supply (authorized): 1,109,172,405,078,475  (!! supply is astronomically large) USDC
+Holders (authorized trustlines): 1,703 | contracts holding: 0 | liquidity pools: 7
+Issuer flags: required=no, revocable=no, immutable=no, clawback_enabled=no
+Issuer signers: 1 | thresholds: {'low_threshold': 0, 'med_threshold': 0, 'high_threshold': 0}
+DEX vs XLM: best bid None / best ask 0.0 XLM, spread None%, bid depth 0 USDC (top 20)
+Issuers using code USDC (sampled): 200 | with more holders than this one: 3
+Verdict:
+  [warn] Issuer punya home domain tapi stellar.toml-nya TIDAK mencantumkan aset ini.
+  [RISK] Issuer lain dengan kode sama punya pemegang LEBIH BANYAK — waspada tiruan.
+  [info] Banyak issuer memakai kode ini; kode saja tidak membuktikan apa pun, cek issuer-nya.
+  [warn] Tidak ada order beli vs XLM di order book DEX.

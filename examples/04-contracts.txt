@@ -1,0 +1,13 @@
+$ python3 orbitcheck.py contract CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75
+=== Contract CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75 (mainnet) ===
+Executable: stellar_asset (Stellar Asset Contract — built-in, no custom WASM)
+Instance storage entries: 3 | keys: METADATA
+Instance TTL: live until ledger 69,095,570 (~171.0 days from ledger 66,141,065); expired state must be restored before use.
+Recent contract events: 20 sampled in last 1,000 ledgers | example at ledger 66,140,065, topics ['transfer', 'address', 'address', 'USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN'], tx cd3e171dbf26322c9c3ddab41b2553337dba127512fdbfc87b8403a0f5801d84
+
+$ python3 orbitcheck.py contract CA4HEQTL2WPEUYKYKCDOHCDNIV4QHNJ7EL4J4NQ6VADP7SYHVRYZ7AW2
+=== Contract CA4HEQTL2WPEUYKYKCDOHCDNIV4QHNJ7EL4J4NQ6VADP7SYHVRYZ7AW2 (mainnet) ===
+Executable: wasm | WASM hash 5db738b05d9148128a240b0e2c1cb935c2805192bf98a579421aacda364c8dae
+Instance storage entries: 4
+Instance TTL: live until ledger 67,234,828 (~63.3 days from ledger 66,141,066); expired state must be restored before use.
+Recent contract events: 0 sampled in last 1,000 ledgers (no activity in window)

@@ -1,0 +1,14 @@
+$ python3 orbitcheck.py asset USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN
+=== USDC issued by GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN (mainnet) ===
+Issuer org (stellar.toml): Circle Internet Financial, LLC
+Supply (authorized): 282,419,699.5011778 USDC
+Holders (authorized trustlines): 2,646,661 | contracts holding: 47,583 | liquidity pools: 922
+Issuer flags: required=no, revocable=YES, immutable=no, clawback_enabled=no
+Issuer signers: 5 | thresholds: {'low_threshold': 2, 'med_threshold': 2, 'high_threshold': 2}
+Soroban asset contract (SAC): CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75
+DEX vs XLM: best bid 8.8550743 / best ask 8.8647138 XLM, spread 0.109%, bid depth 585,577.47 USDC (top 20)
+Issuers using code USDC (sampled): 200 | with more holders than this one: 0
+Verdict:
+  [warn] Issuer can freeze/revoke trustlines (auth_revocable).
+  [OK]   stellar.toml on the issuer's home domain lists this exact code+issuer.
+  [info] Many issuers use this code; the code alone proves nothing, check the issuer.
