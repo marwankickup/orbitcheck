@@ -328,8 +328,11 @@ def check_asset(net, code, issuer):
     q = urllib.parse.urlencode({"asset_code": code, "limit": 200})
     same_code = http_get_json(f"{horizon}/assets?{q}")["_embedded"]["records"]
     holders = rec["accounts"]["authorized"]
+    # Exclude this issuer itself: its holder count can tick up between the
+    # two Horizon queries, which would otherwise flag it as its own rival.
     bigger = sum(1 for r in same_code
-                 if r["accounts"]["authorized"] > holders)
+                 if r.get("asset_issuer") != issuer
+                 and r["accounts"]["authorized"] > holders)
     report = {
         "found": True, "network": net, "code": code, "issuer": issuer,
         "contract_id": rec.get("contract_id"),
